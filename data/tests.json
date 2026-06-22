@@ -1,0 +1,716 @@
+[
+  {
+    "_id": "467oo0zspyalqhgi8iv1w",
+    "createdAt": "2026-06-21T06:41:35.299Z",
+    "updatedAt": "2026-06-21T06:41:35.299Z",
+    "title": "Beginner Grammar Test 1",
+    "level": "Beginner",
+    "questions": [
+      {
+        "question": "She ___ a student at our school.",
+        "options": [
+          "am",
+          "is",
+          "are",
+          "be"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      },
+      {
+        "question": "They ___ playing football in the garden.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "do"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      },
+      {
+        "question": "I have ___ apple and two bananas.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "some"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      },
+      {
+        "question": "Where ___ you live?",
+        "options": [
+          "does",
+          "are",
+          "do",
+          "is"
+        ],
+        "correctOption": 2,
+        "category": "grammar"
+      },
+      {
+        "question": "This is my brother. ___ name is Tom.",
+        "options": [
+          "He",
+          "His",
+          "Him",
+          "Her"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      },
+      {
+        "question": "We go to school ___ 8 o'clock.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "to"
+        ],
+        "correctOption": 2,
+        "category": "grammar"
+      },
+      {
+        "question": "My mother ___ delicious cakes.",
+        "options": [
+          "make",
+          "makes",
+          "making",
+          "made"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      },
+      {
+        "question": "___ there any water in the glass?",
+        "options": [
+          "Is",
+          "Are",
+          "Do",
+          "Have"
+        ],
+        "correctOption": 0,
+        "category": "grammar"
+      },
+      {
+        "question": "I don't like ___ coffee.",
+        "options": [
+          "some",
+          "any",
+          "a",
+          "many"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      },
+      {
+        "question": "Look! The baby is ___.",
+        "options": [
+          "sleep",
+          "sleeping",
+          "sleeps",
+          "slept"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      }
+    ]
+  },
+  {
+    "_id": "7j90u1c82hvtdypff1tjj",
+    "createdAt": "2026-06-21T06:41:35.300Z",
+    "updatedAt": "2026-06-21T06:41:35.300Z",
+    "title": "Beginner Vocabulary Test 1",
+    "level": "Beginner",
+    "questions": [
+      {
+        "question": "Which word is a fruit?",
+        "options": [
+          "Carrot",
+          "Potato",
+          "Banana",
+          "Onion"
+        ],
+        "correctOption": 2,
+        "category": "vocabulary"
+      },
+      {
+        "question": "What is the opposite of 'hot'?",
+        "options": [
+          "Warm",
+          "Cold",
+          "Dry",
+          "Wet"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "A person who teaches students is a ___.",
+        "options": [
+          "Doctor",
+          "Teacher",
+          "Driver",
+          "Farmer"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "Which animal bark?",
+        "options": [
+          "Cat",
+          "Cow",
+          "Dog",
+          "Sheep"
+        ],
+        "correctOption": 2,
+        "category": "vocabulary"
+      },
+      {
+        "question": "What do we use to write on paper?",
+        "options": [
+          "Spoon",
+          "Pen",
+          "Key",
+          "Book"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "The day after Tuesday is ___.",
+        "options": [
+          "Monday",
+          "Thursday",
+          "Wednesday",
+          "Friday"
+        ],
+        "correctOption": 2,
+        "category": "vocabulary"
+      },
+      {
+        "question": "Which color is the grass?",
+        "options": [
+          "Blue",
+          "Yellow",
+          "Green",
+          "Red"
+        ],
+        "correctOption": 2,
+        "category": "vocabulary"
+      },
+      {
+        "question": "A place where you can buy books is a ___.",
+        "options": [
+          "Library",
+          "Bookshop",
+          "Bakery",
+          "Cinema"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "Your father's sister is your ___.",
+        "options": [
+          "Uncle",
+          "Aunt",
+          "Cousin",
+          "Mother"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "What is the opposite of 'heavy'?",
+        "options": [
+          "Light",
+          "Soft",
+          "Small",
+          "Thin"
+        ],
+        "correctOption": 0,
+        "category": "vocabulary"
+      }
+    ]
+  },
+  {
+    "_id": "ho6qv6c2i4nauqt4kwxrru",
+    "createdAt": "2026-06-21T06:41:35.300Z",
+    "updatedAt": "2026-06-21T06:41:35.300Z",
+    "title": "Elementary Grammar Test 1",
+    "level": "Elementary",
+    "questions": [
+      {
+        "question": "Yesterday, we ___ to the cinema and saw a great movie.",
+        "options": [
+          "go",
+          "gone",
+          "went",
+          "going"
+        ],
+        "correctOption": 2,
+        "category": "grammar"
+      },
+      {
+        "question": "He is the ___ student in our class.",
+        "options": [
+          "intelligent",
+          "more intelligent",
+          "most intelligent",
+          "as intelligent"
+        ],
+        "correctOption": 2,
+        "category": "grammar"
+      },
+      {
+        "question": "If it rains tomorrow, we ___ stay at home.",
+        "options": [
+          "will",
+          "would",
+          "are",
+          "going to"
+        ],
+        "correctOption": 0,
+        "category": "grammar"
+      },
+      {
+        "question": "Have you ___ visited London?",
+        "options": [
+          "ever",
+          "never",
+          "yet",
+          "already"
+        ],
+        "correctOption": 0,
+        "category": "grammar"
+      },
+      {
+        "question": "She has been working here ___ three years.",
+        "options": [
+          "since",
+          "for",
+          "during",
+          "ago"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      },
+      {
+        "question": "This laptop is ___. I bought it yesterday.",
+        "options": [
+          "my",
+          "mine",
+          "me",
+          "myself"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      },
+      {
+        "question": "You ___ smoke in the hospital. It's forbidden.",
+        "options": [
+          "don't have to",
+          "mustn't",
+          "needn't",
+          "shouldn't"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      },
+      {
+        "question": "___ they were tired, they continued working.",
+        "options": [
+          "Because",
+          "Although",
+          "But",
+          "Despite"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      },
+      {
+        "question": "We decided ___ a new car.",
+        "options": [
+          "buying",
+          "to buy",
+          "buy",
+          "for buy"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      },
+      {
+        "question": "The window ___ broken by the wind last night.",
+        "options": [
+          "is",
+          "was",
+          "were",
+          "has been"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      }
+    ]
+  },
+  {
+    "_id": "7y032bz10efk9jrzcvpt9o",
+    "createdAt": "2026-06-21T06:41:35.300Z",
+    "updatedAt": "2026-06-21T06:41:35.300Z",
+    "title": "Elementary Vocabulary Test 1",
+    "level": "Elementary",
+    "questions": [
+      {
+        "question": "The flight was delayed due to heavy ___.",
+        "options": [
+          "fog",
+          "water",
+          "air",
+          "cloud"
+        ],
+        "correctOption": 0,
+        "category": "vocabulary"
+      },
+      {
+        "question": "To 'cancel' a meeting means to ___.",
+        "options": [
+          "postpone it",
+          "start it",
+          "call it off",
+          "change it"
+        ],
+        "correctOption": 2,
+        "category": "vocabulary"
+      },
+      {
+        "question": "A person who designs buildings is an ___.",
+        "options": [
+          "Artist",
+          "Engineer",
+          "Architect",
+          "Carpenter"
+        ],
+        "correctOption": 2,
+        "category": "vocabulary"
+      },
+      {
+        "question": "Which word means 'very tired'?",
+        "options": [
+          "Exhausted",
+          "Excited",
+          "Anxious",
+          "Bored"
+        ],
+        "correctOption": 0,
+        "category": "vocabulary"
+      },
+      {
+        "question": "The luggage was too ___ for her to carry alone.",
+        "options": [
+          "light",
+          "tiny",
+          "bulky",
+          "thin"
+        ],
+        "correctOption": 2,
+        "category": "vocabulary"
+      },
+      {
+        "question": "I need to make an ___ with the dentist.",
+        "options": [
+          "agreement",
+          "appointment",
+          "application",
+          "interview"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "The opposite of 'generous' is ___.",
+        "options": [
+          "kind",
+          "selfish",
+          "mean",
+          "greedy"
+        ],
+        "correctOption": 2,
+        "category": "vocabulary"
+      },
+      {
+        "question": "If something is 'compulsory', it means it is ___.",
+        "options": [
+          "free",
+          "required",
+          "difficult",
+          "interesting"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "She got a ___ because she performed well at work.",
+        "options": [
+          "payment",
+          "promotion",
+          "permission",
+          "punishment"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "Which vehicle flies in the air?",
+        "options": [
+          "Submarine",
+          "Helicopter",
+          "Motorcycle",
+          "Yacht"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      }
+    ]
+  },
+  {
+    "_id": "qene7gln0s3qxanu70t8c",
+    "createdAt": "2026-06-21T06:41:35.301Z",
+    "updatedAt": "2026-06-21T06:41:35.301Z",
+    "title": "Intermediate Grammar Test 1",
+    "level": "Intermediate",
+    "questions": [
+      {
+        "question": "By the time the police arrived, the thieves ___.",
+        "options": [
+          "escaped",
+          "had escaped",
+          "were escaping",
+          "have escaped"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      },
+      {
+        "question": "I wish I ___ more time to study last week.",
+        "options": [
+          "have",
+          "had",
+          "had had",
+          "would have"
+        ],
+        "correctOption": 2,
+        "category": "grammar"
+      },
+      {
+        "question": "She suggested ___ to the museum instead of the mall.",
+        "options": [
+          "to go",
+          "going",
+          "we go",
+          "go"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      },
+      {
+        "question": "Hardly ___ entered the room when the lights went out.",
+        "options": [
+          "had he",
+          "he had",
+          "did he",
+          "he did"
+        ],
+        "correctOption": 0,
+        "category": "grammar"
+      },
+      {
+        "question": "You had better ___ late for the interview.",
+        "options": [
+          "not to be",
+          "not be",
+          "to not be",
+          "don't be"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      },
+      {
+        "question": "The teacher made us ___ the entire essay.",
+        "options": [
+          "rewrite",
+          "to rewrite",
+          "rewriting",
+          "rewrote"
+        ],
+        "correctOption": 0,
+        "category": "grammar"
+      },
+      {
+        "question": "No sooner had she started reading ___ the phone rang.",
+        "options": [
+          "when",
+          "then",
+          "than",
+          "that"
+        ],
+        "correctOption": 2,
+        "category": "grammar"
+      },
+      {
+        "question": "The castle, ___ was built in the 12th century, is now a museum.",
+        "options": [
+          "which",
+          "that",
+          "whose",
+          "where"
+        ],
+        "correctOption": 0,
+        "category": "grammar"
+      },
+      {
+        "question": "He talks as if he ___ everything, but he doesn't.",
+        "options": [
+          "knows",
+          "knew",
+          "know",
+          "had known"
+        ],
+        "correctOption": 1,
+        "category": "grammar"
+      },
+      {
+        "question": "Unless it ___ snowing, we won't be able to drive.",
+        "options": [
+          "stops",
+          "doesn't stop",
+          "will stop",
+          "stopped"
+        ],
+        "correctOption": 0,
+        "category": "grammar"
+      }
+    ]
+  },
+  {
+    "_id": "dsjjrhu7mddmiynkqu5bc",
+    "createdAt": "2026-06-21T06:41:35.301Z",
+    "updatedAt": "2026-06-21T06:41:35.301Z",
+    "title": "Intermediate Vocabulary Test 1",
+    "level": "Intermediate",
+    "questions": [
+      {
+        "question": "The decision was made to ___ the old building and construct a new school.",
+        "options": [
+          "renovate",
+          "demolish",
+          "damage",
+          "discard"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "Her arguments were so ___ that everyone agreed with her.",
+        "options": [
+          "vague",
+          "persuasive",
+          "ambiguous",
+          "superficial"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "The new CEO wants to implement ___ changes to boost productivity.",
+        "options": [
+          "gradual",
+          "drastic",
+          "minor",
+          "trivial"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "Due to inflation, the purchasing power of the currency has ___.",
+        "options": [
+          "fluctuated",
+          "diminished",
+          "enhanced",
+          "stagnated"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "He is very ___ and always pays attention to tiny details.",
+        "options": [
+          "negligent",
+          "meticulous",
+          "stubborn",
+          "indifferent"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "The company's profits have been ___ for the last three quarters.",
+        "options": [
+          "consistent",
+          "lucrative",
+          "redundant",
+          "turbulent"
+        ],
+        "correctOption": 0,
+        "category": "vocabulary"
+      },
+      {
+        "question": "She was ___ by the sudden change in plans and didn't know what to do.",
+        "options": [
+          "astonished",
+          "bewildered",
+          "intrigued",
+          "delighted"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "Which word is a synonym for 'accidental'?",
+        "options": [
+          "Deliberate",
+          "Inadvertent",
+          "Intentional",
+          "Inevitable"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "The government has placed a tariff on ___ goods to protect local manufacturers.",
+        "options": [
+          "domestic",
+          "imported",
+          "subsidized",
+          "scarce"
+        ],
+        "correctOption": 1,
+        "category": "vocabulary"
+      },
+      {
+        "question": "The doctor recommended a series of tests to ___ the cause of the symptoms.",
+        "options": [
+          "ascertain",
+          "speculate",
+          "ignore",
+          "prescribe"
+        ],
+        "correctOption": 0,
+        "category": "vocabulary"
+      }
+    ]
+  }
+]

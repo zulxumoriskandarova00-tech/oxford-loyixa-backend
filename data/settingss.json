@@ -1,0 +1,15 @@
+[
+  {
+    "_id": "bye9lj1zvy4mk07dx5fqm",
+    "createdAt": "2026-06-21T06:41:35.059Z",
+    "updatedAt": "2026-06-21T06:41:35.059Z",
+    "key": "global_settings",
+    "testRewards": {
+      "Beginner": 50,
+      "Elementary": 100,
+      "Intermediate": 150
+    },
+    "readingReward": 5000,
+    "minReadingScoreForReward": 22
+  }
+]

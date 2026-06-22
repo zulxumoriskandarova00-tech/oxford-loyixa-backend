@@ -1,0 +1,93 @@
+[
+  {
+    "_id": "dkfn0exh9uoztk7rhmrsk",
+    "createdAt": "2026-06-21T06:41:35.298Z",
+    "updatedAt": "2026-06-21T14:05:42.050Z",
+    "title": "The Whisper of the Wind",
+    "author": "Elena Vance",
+    "level": "Beginner",
+    "coverImageUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=400&q=80",
+    "description": "A simple story about a young girl named Lily who lives in a small valley and learns to listen to the whispers of nature.",
+    "pages": [
+      "Lily lived in a beautiful valley. She loved the green trees and the tall mountains. Every morning, she walked in the forest. She listened to the birds. They sang sweet songs. But Lily wanted to hear something else. Her grandmother always said, 'The wind has secrets. If you listen carefully, it will whisper to you.'",
+      "One afternoon, Lily sat under a very old oak tree. The sky was blue, and the clouds were white. A soft breeze started to blow. Lily closed her eyes. She stopped thinking. She just listened. The leaves of the oak tree danced. 'Shhh, shhh,' they said. Lily smiled. She felt very peaceful. Then, she heard a soft voice. It was like a song.",
+      "The voice said, 'Be kind, Lily. The earth loves you. Look at the river, look at the sky. Everything is connected.' Lily opened her eyes. The wind was warm. She knew her grandmother was right. The wind was not just air. It was a friend. From that day on, Lily never felt alone. She knew the wind would always talk to her."
+    ],
+    "readCount": 1
+  },
+  {
+    "_id": "4pprfe465rtch8hwdbz2r",
+    "createdAt": "2026-06-21T06:41:35.298Z",
+    "updatedAt": "2026-06-21T06:41:35.298Z",
+    "title": "The Lost Compass",
+    "author": "Richard Stone",
+    "level": "Beginner",
+    "coverImageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400&q=80",
+    "description": "Ben finds a golden compass in his grandfather's attic. It does not point north, but instead points to what his heart desires.",
+    "pages": [
+      "Ben liked his grandfather's house. It was full of old things. One day, Ben went to the attic. The attic was dark and dusty. In the corner, he saw a wooden box. He opened the box. Inside, there was a beautiful golden compass. It looked very old and valuable. Ben was very excited.",
+      "Ben looked at the needle of the compass. It was pointing in a strange direction. It did not point north. He walked to the left, but the needle turned to the right. He walked to the window, and the needle pointed to the garden. Ben realized this was not a normal compass. It was a magic compass.",
+      "Ben went to the garden. The needle pointed to an old wall. Under the wall, Ben found a small metal key. He showed it to his grandfather. Grandfather smiled. 'Ah, you found it,' he said. 'This key opens my old diary. It contains all our family stories.' Ben was happy. The compass did not show north; it showed what was important."
+    ]
+  },
+  {
+    "_id": "p7za9svfut4blscm5tvrp",
+    "createdAt": "2026-06-21T06:41:35.298Z",
+    "updatedAt": "2026-06-21T06:41:35.298Z",
+    "title": "The Mystery of Oakwood Manor",
+    "author": "Sarah Black",
+    "level": "Elementary",
+    "coverImageUrl": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=400&q=80",
+    "description": "Two young siblings spend their summer holiday at an old estate, only to discover a secret library hidden behind a bookshelf.",
+    "pages": [
+      "Leo and Maya were not happy. They had to spend three weeks of summer holiday at Oakwood Manor, their uncle's old house in the country. The house was enormous, cold, and smelled of old paper. There was no internet, and the nearest village was five miles away. 'This is going to be the most boring summer ever,' Leo sighed, looking out of the window at the heavy rain.",
+      "On their second day, the rain stopped, but Maya decided to explore the manor's massive parlor. The room was filled with floor-to-ceiling bookshelves. Maya noticed that one shelf, containing dusty encyclopedias from the 19th century, felt loose. She pulled a blue book titled 'Legends of the North.' Suddenly, there was a clicking sound. The bookshelf slowly swung open like a door, revealing a dark corridor.",
+      "Maya called Leo, her heart racing with excitement. Together, they walked down the passage, using Leo's phone flashlight. At the end of the corridor, they found a beautiful room filled with ancient maps, shiny globes, and a desk with a large leather notebook. It was a secret library! The notebook belonged to their great-grandfather, who had been a famous explorer. Their boring holiday had just become an adventure."
+    ]
+  },
+  {
+    "_id": "r0u6pm1p4ninkbkwry9iwl",
+    "createdAt": "2026-06-21T06:41:35.298Z",
+    "updatedAt": "2026-06-21T06:41:35.298Z",
+    "title": "The Clockmaker's Secret",
+    "author": "Thomas Vance",
+    "level": "Elementary",
+    "coverImageUrl": "https://images.unsplash.com/photo-1495707902641-75cac588d2e9?w=400&q=80",
+    "description": "An apprentice in a small Swiss town discovers that his master's clocks are capable of pausing time for just a few seconds.",
+    "pages": [
+      "In the quiet town of Geneva, old master Albert was famous for his clocks. People came from all over Europe to buy his watches. Toby, a fourteen-year-old orphan, was Albert's apprentice. Toby swept the floor, polished the brass, and watched Albert work. Albert was always quiet, but he spent hours working on a silver pocket watch that he kept locked in a drawer.",
+      "One evening, Albert fell asleep at his workbench. The drawer was unlocked. Toby's curiosity was too strong. He opened the drawer and picked up the silver watch. It had strange blue runes engraved on the back. As Toby pressed the top button, all ticking sounds in the shop stopped. The pendulum on the wall clock froze mid-swing. A fly in the air stopped moving. Toby gasped—time had stopped!",
+      "Toby walked around the room in absolute silence. He stepped outside. The horses on the street were frozen, and water from a fountain stayed suspended in the air. Ten seconds later, the silver watch clicked, and everything returned to normal. Toby quickly put the watch back. Now he understood why Albert's clocks were so perfect: the master clockmaker had found a way to catch time itself."
+    ]
+  },
+  {
+    "_id": "aqjz9teomx9k208wqvk08",
+    "createdAt": "2026-06-21T06:41:35.299Z",
+    "updatedAt": "2026-06-21T06:41:35.299Z",
+    "title": "The Echoes of Tomorrow",
+    "author": "Marcus Aurel",
+    "level": "Intermediate",
+    "coverImageUrl": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?w=400&q=80",
+    "description": "A young scientist accidentally builds a receiver that picks up radio broadcasts from exactly twenty-four hours in the future.",
+    "pages": [
+      "Dr. Sophia Lin was not trying to build a time machine. She was working on a high-frequency receiver designed to detect weak signals from outer space. After months of writing code and assembling circuits, she finally turned it on. The speaker buzzed, and then a clear voice came through. It was a local news report detailing a massive warehouse fire downtown. Sophia checked the date—it was June 22nd. But the broadcast kept referring to the fire 'yesterday on June 21st.'",
+      "Sophia was confused. The current date was June 21st, and it was 10:00 AM. According to the radio broadcast, the fire would start at 8:00 PM tonight. She drove to the warehouse district. Everything was quiet. She debated calling the police but feared they would think she was crazy. As evening approached, she stayed near the warehouse. At exactly 7:58 PM, she noticed a spark coming from an old electrical box outside the building. Within minutes, smoke appeared.",
+      "Sophia immediately called the fire department. Because of her early warning, the firefighters arrived within minutes and managed to extinguish the flame before it could spread. The warehouse was saved. Returning to her laboratory, Sophia listened to the receiver again. The broadcast had changed: it now reported a minor electrical incident that was quickly resolved. She realized she had not just listened to the future—she had successfully altered it."
+    ]
+  },
+  {
+    "_id": "95066e4vv9d5e8dqt9w163",
+    "createdAt": "2026-06-21T06:41:35.299Z",
+    "updatedAt": "2026-06-21T06:41:35.299Z",
+    "title": "The Canvas of Dreams",
+    "author": "Isabella Martinez",
+    "level": "Intermediate",
+    "coverImageUrl": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400&q=80",
+    "description": "An art restorer working in Florence discovers a hidden painting beneath a Renaissance masterpiece that changes her understanding of history.",
+    "pages": [
+      "As a senior art restorer at the Uffizi Gallery in Florence, Clara was accustomed to handling history. Her current assignment was a portrait of a noblewoman painted in 1542 by an unknown pupil of Michelangelo. Using modern X-ray imaging, Clara analyzed the canvas layers. Beneath the heavy oils of the noblewoman's dress, she noticed a completely different outline. There was an under-painting, a practice not uncommon, but the style of the strokes looked incredibly familiar.",
+      "With extreme care, using microscopic tools and organic solvents, Clara began removing the top layer of varnish and over-paint in a small corner. What she uncovered took her breath away. It was a painting of a modern city skyline—complete with skyscrapers, metal bridges, and flying contraptions that resembled modern airplanes. Carbon dating of the canvas and the base pigment confirmed that both layers were painted in the mid-16th century.",
+      "The discovery sent shockwaves through Clara's rational mind. How could an artist from the Renaissance paint skyscrapers and aircraft with such vivid detail? In the bottom right corner of the hidden painting, she discovered a small monogram: 'L.D.V.' Clara stared at it, realizing that Leonardo da Vinci's notebooks of futuristic inventions were not just theoretical sketches. The master had seen the future, painted it, and then hidden it away to protect it from the Inquisition."
+    ]
+  }
+]

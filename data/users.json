@@ -1,0 +1,124 @@
+[
+  {
+    "_id": "nl20nj5qy0drlspwxnt62o",
+    "createdAt": "2026-06-21T06:41:35.124Z",
+    "updatedAt": "2026-06-21T19:25:34.119Z",
+    "name": "Sitora Teacher",
+    "username": "SITORA",
+    "password": "$2b$10$vYQm1mCYBiV0bWOEkNW4/eTN/.WFkx.1IBAZl5MW7wGZYAYYFhjNi",
+    "phone": "+998901234567",
+    "level": "Intermediate",
+    "role": "admin",
+    "status": "active",
+    "loginHistory": [
+      {
+        "date": "2026-06-21T06:45:15.165Z",
+        "ip": "::1"
+      },
+      {
+        "date": "2026-06-21T14:04:51.705Z",
+        "ip": "::1"
+      },
+      {
+        "date": "2026-06-21T14:47:17.772Z",
+        "ip": "::1"
+      },
+      {
+        "date": "2026-06-21T14:55:46.668Z",
+        "ip": "::1"
+      },
+      {
+        "date": "2026-06-21T15:09:34.371Z",
+        "ip": "::1"
+      },
+      {
+        "date": "2026-06-21T19:25:34.119Z",
+        "ip": "::1"
+      }
+    ],
+    "booksRead": 1
+  },
+  {
+    "_id": "8ddqluxdj62h6i3zkmaadp",
+    "createdAt": "2026-06-21T06:41:35.180Z",
+    "updatedAt": "2026-06-21T06:41:35.180Z",
+    "name": "Temur Alimov",
+    "username": "temur12",
+    "password": "$2b$10$lzJMve5tsWphXwxxQdBfa.qgWmIdM2zw76UaY2LtBMez5mvWSG2C2",
+    "phone": "+998935552211",
+    "level": "Beginner",
+    "balance": 5500,
+    "earnedMoney": 5500,
+    "completedTests": 10,
+    "booksRead": 2,
+    "avatar": "avatar2",
+    "status": "active"
+  },
+  {
+    "_id": "8mmwka7wq8yxa3vfx0wiyq",
+    "createdAt": "2026-06-21T06:41:35.240Z",
+    "updatedAt": "2026-06-21T06:41:35.240Z",
+    "name": "Anna Petrova",
+    "username": "anna_p",
+    "password": "$2b$10$VlMBnQs42MTVurCnBwJj/Ou1hiitW.xnxuSiQrjdBYz3Fov6jDVkS",
+    "phone": "+998971113344",
+    "level": "Elementary",
+    "balance": 10200,
+    "earnedMoney": 10200,
+    "completedTests": 22,
+    "booksRead": 4,
+    "avatar": "avatar5",
+    "status": "active"
+  },
+  {
+    "_id": "adcsnvk3u6e0d5ees48r5",
+    "createdAt": "2026-06-21T06:41:35.297Z",
+    "updatedAt": "2026-06-21T06:41:35.297Z",
+    "name": "Dilshod Karimov",
+    "username": "dilshod_k",
+    "password": "$2b$10$uyf4UauMiyTUE38b4Sm0PeLMWftKQTHSofSqF9EiICFhpUl.jtXPO",
+    "phone": "+998909998877",
+    "level": "Intermediate",
+    "balance": 150,
+    "earnedMoney": 5150,
+    "completedTests": 3,
+    "booksRead": 1,
+    "avatar": "avatar3",
+    "status": "blocked",
+    "blockExpiresAt": "2026-06-21T11:41:35.296Z"
+  },
+  {
+    "_id": "l4qm15i2kimzn51udjqfsc",
+    "createdAt": "2026-06-21T06:45:15.235Z",
+    "updatedAt": "2026-06-21T06:45:15.235Z",
+    "name": "Verification Student",
+    "username": "test_student_1782024315130",
+    "password": "$2b$10$9kSb0fIw.UxbFMnaHyiJK.sR6xubDgnYsgI8SmhU1Ue/w1ikf612O",
+    "phone": "+998909876543",
+    "level": "Beginner",
+    "role": "student",
+    "status": "active"
+  },
+  {
+    "_id": "upys03eh1bpueiz2420mt",
+    "createdAt": "2026-06-21T15:10:53.560Z",
+    "updatedAt": "2026-06-21T19:24:15.715Z",
+    "name": "Quvonchbek",
+    "username": "Quvonchbek",
+    "password": "$2b$10$Nufn1KT2eU/vR4qLj5arZeHKnrO.fNF34wL9dp1cBKU4Aquo6Stl6",
+    "phone": "",
+    "level": "Beginner",
+    "role": "student",
+    "status": "active",
+    "loginHistory": [
+      {
+        "date": "2026-06-21T15:11:01.505Z",
+        "ip": "::1"
+      },
+      {
+        "date": "2026-06-21T19:24:15.714Z",
+        "ip": "::1"
+      }
+    ]
+  }
+]

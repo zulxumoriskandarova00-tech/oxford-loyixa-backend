@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "58eiem5uqf53in4si34ucm",
+    "createdAt": "2026-06-21T06:41:35.297Z",
+    "updatedAt": "2026-06-21T06:41:35.297Z",
+    "studentId": "8ddqluxdj62h6i3zkmaadp",
+    "studentName": "Temur Alimov",
+    "amount": 5000,
+    "source": "reading",
+    "targetTitle": "A Day in London"
+  },
+  {
+    "_id": "ka7jwi1xs3s2y9lji2ip",
+    "createdAt": "2026-06-21T06:41:35.297Z",
+    "updatedAt": "2026-06-21T06:41:35.297Z",
+    "studentId": "8ddqluxdj62h6i3zkmaadp",
+    "studentName": "Temur Alimov",
+    "amount": 500,
+    "source": "test",
+    "targetTitle": "Beginner Grammar Test 1"
+  },
+  {
+    "_id": "dt1lsarrwttbrhdepvrcs6",
+    "createdAt": "2026-06-21T06:41:35.297Z",
+    "updatedAt": "2026-06-21T06:41:35.297Z",
+    "studentId": "8mmwka7wq8yxa3vfx0wiyq",
+    "studentName": "Anna Petrova",
+    "amount": 10000,
+    "source": "reading",
+    "targetTitle": "The History of Tea"
+  },
+  {
+    "_id": "c0a45mh8yoqw2imkg7fufp",
+    "createdAt": "2026-06-21T06:41:35.297Z",
+    "updatedAt": "2026-06-21T06:41:35.297Z",
+    "studentId": "8mmwka7wq8yxa3vfx0wiyq",
+    "studentName": "Anna Petrova",
+    "amount": 200,
+    "source": "test",
+    "targetTitle": "Elementary Grammar Test 1"
+  }
+]
