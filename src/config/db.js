@@ -203,8 +203,10 @@ const connectDB = async () => {
     console.log('MongoDB database connected successfully.');
     isConnected = true;
     useFallback = false;
-  } catch (error) {
-    console.warn('MongoDB connection failed. Falling back to self-contained JSON-file database.');
+  }
+  catch (error) {
+ console.error('MONGODB ERROR:', error);
+  console.warn('MongoDB connection failed. Falling back to self-contained JSON-file database.');
     isConnected = false;
     useFallback = true;
   }
